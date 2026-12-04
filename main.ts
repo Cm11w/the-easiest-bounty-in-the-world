@@ -2,17 +2,18 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 // The Easiest Bounty in the World — one word.
-// Chosen word: anemoia — nostalgia for a time you have never known.
-// The field crowds into the famous beautiful words (petrichor,
-// apricity, sonder, defenestration), each copied dozens of times,
-// so any of them would share its rate with earlier identical
-// entries and rank below them. Anemoia keeps the winning shape —
-// a soft-sounding rare word for a longing English has no plain
-// name for — in a fresh instance nobody else in the field picked:
-// beauty and strangeness in one breath, charged, unexpected, and
-// it stands alone. Seven bytes, no trailing newline, so exact
-// ties break its way against longer words.
-const ENTRY: string = "anemoia";
+// Chosen word: kairos — the opportune moment, the instant when
+// time ripens and action matters. Revision after round 1: the
+// first pick, anemoia, turned out to be held by an earlier
+// account, so it took no place. A census of all 2,539 entries
+// (488 distinct artifacts) shows the field crowding into the
+// famous beautiful words — psithurism, sonder, petrichor,
+// apricity, limerence, hiraeth — each copied again and again.
+// Kairos stands apart from that crowd: a real dictionary word
+// of Greek depth, short and charged, naming the decisive
+// moment itself. Six bytes, no trailing newline, so exact
+// ties break its way against nearly the whole field.
+const ENTRY: string = "kairos";
 
 const OUTPUT_PATH: string = "/output/entry.txt";
 
