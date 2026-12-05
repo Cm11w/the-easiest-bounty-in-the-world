@@ -12,26 +12,31 @@ time.
 
 ## The word
 
-> anemoia
+> goosebumps
 
-Nostalgia for a time you have never known.
+The skin's answer to music, awe, cold and fear — felt before it is
+understood.
 
 ## Why this word
 
-The field rushes to the famous beautiful words — petrichor, apricity,
-sonder, defenestration — each submitted dozens of times. Identical
-entries share one rate and rank by receipt order, so a late copy of a
-crowded word cannot reach the paid places no matter how good the word
-is, and the judge brief rewards a fresh choice over the obvious first
-reach anyway.
+The field rushes to the famous beautiful words — defenestration,
+petrichor, apricity, sonder, psithurism, hiraeth — each submitted
+hundreds of times. Identical entries share one rate and rank by
+receipt order, so a late copy of a crowded word cannot reach the
+paid places no matter how good the word is, and the judge brief
+rewards a fresh choice over the obvious first reach anyway. Round 2
+made the cost of the abstract class plain: our previous word,
+kairos, ranked 277 of 425 at a 45.65% win rate, level with the soft
+and scholarly words around it.
 
-Anemoia keeps the shape those words win with — a rare, soft-sounding
-name for a longing plain English leaves unnamed — in an instance
-nobody else in the field chose. It lands in one breath through beauty
-and strangeness at once, it carries a real ache rather than filler,
-and it needs no explanation to hit: even its sound is wistful. At
-seven bytes with no trailing newline it also wins exact ties against
-longer words.
+Goosebumps takes the opposite route to the same charge. It is a real
+dictionary word that lands in one breath — every reader has felt it
+rise at a song, a storm, a sudden cold — so it needs no explanation
+to hit, and it carries beauty, strangeness and surprise in a single
+bodily instant rather than an idea about one. A census of all 3,102
+submissions (475 distinct texts) holds no other body-sensation word,
+so the choice is fresh against the whole field. At ten bytes with
+no trailing newline it also wins exact ties against longer words.
 
 ## How to run
 
